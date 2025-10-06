@@ -3,15 +3,147 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Diploma App</title>
+    <title>Emo Track — Monitor your mood and find support</title>
+    <meta name="description" content="Emo Track helps you monitor your emotional state, reflect with a private journal, view insights, and find resources for support." />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <main class="page-root">
-      <section class="hero-section">
-        <h1 class="app-title">Diploma app is running</h1>
-        <p class="app-subtitle">Express server on port 3000</p>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Emo Track home">Emo Track</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#checkin" class="nav-link">Check‑in</a>
+          <a href="#journal" class="nav-link">Journal</a>
+          <a href="#insights" class="nav-link">Insights</a>
+          <a href="#resources" class="nav-link">Resources</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="page-root">
+      <!-- Hero -->
+      <section class="hero-section hero">
+        <div class="container hero-content">
+          <h1 class="app-title hero-title">Track your mood. Get gentle support.</h1>
+          <p class="app-subtitle hero-subtitle">A simple way to record feelings, reflect with a private journal, and see patterns that help you feel better.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#checkin">Start a check‑in</a>
+            <a class="btn btn-ghost" href="#learn">Learn more</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature highlights -->
+      <section id="learn" class="section features">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">What you can do</h2>
+            <p class="section-subtitle">Built to be calming, private, and supportive.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">😊</div>
+              <h3 class="feature-title">Mood check‑ins</h3>
+              <p class="feature-text">Log how you feel in seconds with a simple 1–5 scale and optional tags.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">📓</div>
+              <h3 class="feature-title">Private journal</h3>
+              <p class="feature-text">Write freely. Your entries are stored privately and help you process thoughts.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">📈</div>
+              <h3 class="feature-title">Insights</h3>
+              <p class="feature-text">Spot trends over time and learn what improves or worsens your mood.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">🧭</div>
+              <h3 class="feature-title">Support resources</h3>
+              <p class="feature-text">Quick access to coping tips and crisis resources when you need them.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Check-in teaser -->
+      <section id="checkin" class="section checkin-preview">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">How are you feeling right now?</h2>
+            <p class="section-subtitle">Choose a face that fits and add a note if you’d like.</p>
+          </div>
+          <div class="checkin-card">
+            <div class="mood-scale" role="group" aria-label="Mood scale 1 to 5">
+              <button class="mood-btn" aria-label="Very low">😔</button>
+              <button class="mood-btn" aria-label="Low">🙁</button>
+              <button class="mood-btn" aria-label="Neutral">😐</button>
+              <button class="mood-btn" aria-label="Good">🙂</button>
+              <button class="mood-btn" aria-label="Very good">😄</button>
+            </div>
+            <div class="note-row">
+              <input class="note-input" type="text" placeholder="Optional note" aria-label="Optional note" />
+              <button class="btn btn-primary">Save check‑in</button>
+            </div>
+            <p class="muted">Data saving will be enabled after we connect a database.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Journal -->
+      <section id="journal" class="section journal-preview">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Jot down your thoughts</h2>
+            <p class="section-subtitle">A calm space just for you.</p>
+          </div>
+          <div class="journal-card">
+            <textarea class="journal-textarea" rows="5" placeholder="Write a few lines to reflect…" aria-label="Journal text"></textarea>
+            <div class="journal-actions">
+              <button class="btn btn-primary">Save entry</button>
+              <button class="btn btn-ghost">Clear</button>
+            </div>
+            <p class="muted">Saving will be wired after authentication and database setup.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Insights -->
+      <section id="insights" class="section insights-preview">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">See your patterns</h2>
+            <p class="section-subtitle">A quick snapshot of trends (coming soon).</p>
+          </div>
+          <div class="insights-grid">
+            <div class="insight-card"><h3 class="insight-title">7‑day mood</h3><p class="muted">Chart will appear here.</p></div>
+            <div class="insight-card"><h3 class="insight-title">Top tags</h3><p class="muted">Your most used tags.</p></div>
+            <div class="insight-card"><h3 class="insight-title">Sleep vs mood</h3><p class="muted">Correlation preview.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resources -->
+      <section id="resources" class="section resources">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Resources and support</h2>
+            <p class="section-subtitle">If you are in crisis, please seek immediate help from your local emergency services.</p>
+          </div>
+          <ul class="resource-list">
+            <li class="resource-item">Emergency: Call your local emergency number.</li>
+            <li class="resource-item">988 Suicide & Crisis Lifeline (US): Call or text 988.</li>
+            <li class="resource-item">Samaritans (UK & ROI): Call 116 123.</li>
+          </ul>
+        </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-text">© <span id="y"></span> Emo Track. This app does not replace professional care.</p>
+      </div>
+      <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+    </footer>
   </body>
 </html>
